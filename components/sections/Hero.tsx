@@ -82,7 +82,7 @@ function ProfileCard() {
           />
           <div className="absolute inset-x-0 top-0 bg-linear-to-b from-black/70 to-transparent px-5 pb-10 pt-5 text-center">
             <p className="font-display text-xl font-bold">Kenshin Ruiz</p>
-            <p className="text-xs text-white/70">Full-stack web developer</p>
+            <p className="text-xs text-white/70">Front-End Web Developer</p>
           </div>
           <div className="absolute inset-x-3 bottom-3 flex items-center gap-3 rounded-2xl border border-sky-200/10 bg-slate-950/45 p-2.5 backdrop-blur-xl">
             <div className="relative size-9 shrink-0 overflow-hidden rounded-full bg-sky-900/60">
